@@ -1,0 +1,6 @@
+{
+  "name": "Golden Star",
+  "description": "Hercules Stargame & Star Identity Registry - Fair Star, Golden Star, Starchild",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
